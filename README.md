@@ -5,16 +5,17 @@
 
 ---
 
-## Team Details — `NATURAL---INTELLECTUALS`
+## Team Details — `NATURAL---INTELLECTUALS` (GPCET)
 
-> **Action for Team Lead:** Fill in exact member full names, roll numbers, and college before final email submission.
-
-| Role | Name | Roll No. | College |
+| # | Name | Roll No. | College |
 | --- | --- | --- | --- |
-| **Team Lead** | *TODO: Team Lead Name* | *TODO* | *TODO* |
-| **Member 2** | *TODO: Member 2 Name* | *TODO* | *TODO* |
-| **Member 3** | *TODO: Member 3 Name* | *TODO* | *TODO* |
-| **Member 4** | *TODO: Member 4 Name* | *TODO* | *TODO* |
+| 1 | Bhargav | `24ATA05259` | GPCET |
+| 2 | Rahul | `24ATA05289` | GPCET |
+| 3 | Yogesh | `24ATA05274` | GPCET |
+| 4 | Srishanth | `24ATA05258` | GPCET |
+| 5 | Fareed | `24ATA05262` | GPCET |
+| 6 | Hemanth | `24ATA05267` | GPCET |
+| 7 | Jaswanth | `24ATA05243` | GPCET |
 
 ---
 

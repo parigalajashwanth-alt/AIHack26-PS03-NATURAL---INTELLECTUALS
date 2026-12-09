@@ -65,14 +65,14 @@ def build_pitch_deck(output_pdf: Path) -> Path:
         pdf,
         1,
         "Intelligent KYC Document Processing (PS-03)",
-        "Team NATURAL---INTELLECTUALS | Theme 1: BFSI & FinTech | 100% CPU-Only Open Source",
+        "Team NATURAL---INTELLECTUALS | GPCET | Theme 1: BFSI & FinTech | 100% CPU-Only Open Source",
     )
     _bullet_card(
         pdf,
         14,
         46,
         130,
-        142,
+        128,
         "Problem: Manual KYC Bottlenecks",
         [
             "Banks process lakhs of KYC forms, receipts, ID cards, and letters manually.",
@@ -87,7 +87,7 @@ def build_pitch_deck(output_pdf: Path) -> Path:
         153,
         46,
         130,
-        142,
+        128,
         "Our Solution: Automated STP + Review",
         [
             "Classifies 4 document types (form, receipt, id_card, letter) on CPU.",
@@ -96,6 +96,23 @@ def build_pitch_deck(output_pdf: Path) -> Path:
             "Routes low-confidence cases to a highlighted Human Review Queue with audit log.",
         ],
         accent=(21, 128, 61),
+    )
+    pdf.set_fill_color(241, 245, 249)
+    pdf.set_draw_color(203, 213, 225)
+    pdf.rect(14, 181, 269, 17, style="DF")
+    pdf.set_xy(18, 184)
+    pdf.set_font("Helvetica", "B", 9.5)
+    pdf.set_text_color(27, 54, 93)
+    pdf.cell(
+        261,
+        5,
+        "Team NATURAL---INTELLECTUALS (GPCET): Bhargav (24ATA05259) | Rahul (24ATA05289) | Yogesh (24ATA05274) | Srishanth (24ATA05258)",
+    )
+    pdf.set_xy(18, 190)
+    pdf.cell(
+        261,
+        5,
+        "Fareed (24ATA05262) | Hemanth (24ATA05267) | Jaswanth (24ATA05243)",
     )
 
     # Slide 2: Architecture & CPU Stack
