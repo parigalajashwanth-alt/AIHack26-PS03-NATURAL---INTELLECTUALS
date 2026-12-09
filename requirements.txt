@@ -44,7 +44,6 @@ nbformat==5.11.1
 nest-asyncio2==1.7.4
 numpy==2.5.5
 onnxruntime==1.32.0
-opencv-python==5.1.0.95
 opencv-python-headless==5.1.0.95
 opentelemetry-api==1.46.1
 packaging==26.4

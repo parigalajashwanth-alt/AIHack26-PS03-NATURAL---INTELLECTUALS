@@ -138,15 +138,26 @@ def test_fastapi_endpoints_smoke(tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 
     get_settings.cache_clear()
     sys.path.insert(0, str(PROJECT_ROOT))
-    from app.api import app, get_pipeline
+    from app.api import app as api_app, get_pipeline
+    from app.main import app
 
+    assert api_app is app
     get_pipeline.cache_clear()
     client = TestClient(app)
+
+    home_resp = client.get("/")
+    assert home_resp.status_code == 200
+    assert "text/html" in home_resp.headers["content-type"]
+    assert home_resp.headers["x-frame-options"] == "DENY"
+    assert home_resp.headers["x-content-type-options"] == "nosniff"
+    assert "script-src 'nonce-" in home_resp.headers["content-security-policy"]
+    assert "Intelligent KYC Document Processing" in home_resp.text
+
     health_resp = client.get("/health")
     assert health_resp.status_code == 200
     assert health_resp.json()["cpu_only"] is True
 
-    # Create a quick synthetic image in memory and upload to /api/v1/process
+    # Create a quick synthetic image in memory and upload to /api/v1/process and /api/v1/web-process
     canvas = np.full((500, 900, 3), 255, dtype=np.uint8)
     cv2.putText(canvas, "CUSTOMER KYC APPLICATION FORM", (40, 60), cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 0, 0), 2)
     cv2.putText(canvas, "Applicant Name: Priya Sharma", (40, 130), cv2.FONT_HERSHEY_SIMPLEX, 0.75, (0, 0, 0), 2)
@@ -161,6 +172,41 @@ def test_fastapi_endpoints_smoke(tmp_path: Path, monkeypatch: pytest.MonkeyPatch
     payload = proc_resp.json()
     assert payload["timings_ms"]["total_ms"] < 3000.0
     assert payload["fields"]["id_number"]["value"] in {None, "XXXXXX234F"}
+
+    web_resp = client.post("/api/v1/web-process", files={"file": ("smoke_form.png", png_buf.tobytes(), "image/png")})
+    assert web_resp.status_code == 200
+    web_payload = web_resp.json()
+    assert web_payload["document"]["fields"]["id_number"]["value"] in {None, "XXXXXX234F"}
+    assert web_payload["annotated_image_data_url"].startswith("data:image/png;base64,")
+
+    assert client.post("/api/v1/web-process-sample", params={"sample_name": "../.env"}).status_code == 404
+    sample_file = PROJECT_ROOT / "data" / "synthetic" / "test" / "test_form_00_clean.png"
+    if sample_file.is_file():
+        sample_resp = client.post(
+            "/api/v1/web-process-sample",
+            params={"sample_name": "test/test_form_00_clean.png"},
+        )
+        assert sample_resp.status_code == 200
+        assert sample_resp.json()["annotated_image_data_url"].startswith("data:image/png;base64,")
+
     assert client.get("/api/v1/metrics").status_code == 200
     get_pipeline.cache_clear()
+    get_settings.cache_clear()
+
+
+def test_vercel_config_defaults_to_temp_dir(monkeypatch: pytest.MonkeyPatch) -> None:
+    import tempfile
+
+    for env_key in ("DATA_DIR", "AUDIT_DB_PATH", "AUDIT_LOG_PATH", "APP_LOG_PATH", "MODEL_DIR"):
+        monkeypatch.delenv(env_key, raising=False)
+    monkeypatch.setenv("VERCEL", "1")
+
+    from kyc_doc.config import get_settings
+
+    get_settings.cache_clear()
+    settings = get_settings()
+    temp_root = Path(tempfile.gettempdir()) / "kyc_doc"
+    assert settings.data_dir == temp_root / "data"
+    assert settings.audit_db_path == temp_root / "data" / "audit" / "kyc_audit.db"
+    assert settings.model_dir == PROJECT_ROOT / "models"
     get_settings.cache_clear()
