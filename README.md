@@ -7,15 +7,15 @@
 
 ## Team Details — `NATURAL---INTELLECTUALS` (GPCET)
 
-| # | Name | Roll No. | College |
+| Role | Name | Roll No. | College |
 | --- | --- | --- | --- |
-| 1 | Bhargav | `24ATA05259` | GPCET |
-| 2 | Rahul | `24ATA05289` | GPCET |
-| 3 | Yogesh | `24ATA05274` | GPCET |
-| 4 | Srishanth | `24ATA05258` | GPCET |
-| 5 | Fareed | `24ATA05262` | GPCET |
-| 6 | Hemanth | `24ATA05267` | GPCET |
-| 7 | Jaswanth | `24ATA05243` | GPCET |
+| **Team Lead** | Jaswanth | `24ATA05243` | GPCET |
+| Member | Bhargav | `24ATA05259` | GPCET |
+| Member | Rahul | `24ATA05289` | GPCET |
+| Member | Yogesh | `24ATA05274` | GPCET |
+| Member | Srishanth | `24ATA05258` | GPCET |
+| Member | Fareed | `24ATA05262` | GPCET |
+| Member | Hemanth | `24ATA05267` | GPCET |
 
 ---
 

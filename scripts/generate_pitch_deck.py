@@ -106,13 +106,13 @@ def build_pitch_deck(output_pdf: Path) -> Path:
     pdf.cell(
         261,
         5,
-        "Team NATURAL---INTELLECTUALS (GPCET): Bhargav (24ATA05259) | Rahul (24ATA05289) | Yogesh (24ATA05274) | Srishanth (24ATA05258)",
+        "Team NATURAL---INTELLECTUALS (GPCET) | Lead: Jaswanth (24ATA05243) | Bhargav (24ATA05259) | Rahul (24ATA05289)",
     )
     pdf.set_xy(18, 190)
     pdf.cell(
         261,
         5,
-        "Fareed (24ATA05262) | Hemanth (24ATA05267) | Jaswanth (24ATA05243)",
+        "Yogesh (24ATA05274) | Srishanth (24ATA05258) | Fareed (24ATA05262) | Hemanth (24ATA05267)",
     )
 
     # Slide 2: Architecture & CPU Stack
