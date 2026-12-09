@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e3a5f"/>
+    </marker>
+    <style>
+      .title { font: 700 20px -apple-system, BlinkMacSystemFont, sans-serif; fill: #0f294a; }
+      .sub { font: 400 13px -apple-system, BlinkMacSystemFont, sans-serif; fill: #475569; }
+      .box { fill: #f8fafc; stroke: #1e3a5f; stroke-width: 2; rx: 10; }
+      .box-accent { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 2; rx: 10; }
+      .box-warn { fill: #fff7ed; stroke: #c2410c; stroke-width: 2; rx: 10; }
+      .box-ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 2; rx: 10; }
+      .hdr { font: 700 14px -apple-system, BlinkMacSystemFont, sans-serif; fill: #0f172a; }
+      .txt { font: 400 12px -apple-system, BlinkMacSystemFont, sans-serif; fill: #334155; }
+    </style>
+  </defs>
+  <rect width="1120" height="520" fill="#ffffff"/>
+  <text x="36" y="38" class="title">PS-03 Intelligent KYC Document Processing — CPU-Only Architecture</text>
+  <text x="36" y="60" class="sub">Input Scan -&gt; OpenCV Preprocessing -&gt; RapidOCR (+Optional Telugu) -&gt; Classifier &amp; Hybrid Extractor -&gt; Validation -&gt; STP / Review Queue</text>
+
+  <!-- Row 1: Main Pipeline -->
+  <rect x="36" y="96" width="165" height="96" class="box"/>
+  <text x="52" y="124" class="hdr">1. Document Intake</text>
+  <text x="52" y="146" class="txt">Form / Receipt / ID / Letter</text>
+  <text x="52" y="166" class="txt">Streamlit UI or FastAPI</text>
+
+  <rect x="235" y="96" width="190" height="96" class="box-accent"/>
+  <text x="251" y="124" class="hdr">2. OpenCV Preprocess</text>
+  <text x="251" y="146" class="txt">Resolution Normalize</text>
+  <text x="251" y="164" class="txt">Skew Deskew + Blur Check</text>
+  <text x="251" y="182" class="txt">CLAHE + Unsharp Mask</text>
+
+  <rect x="460" y="96" width="195" height="96" class="box-accent"/>
+  <text x="476" y="124" class="hdr">3. CPU OCR Engine</text>
+  <text x="476" y="146" class="txt">RapidOCR (ONNXRuntime)</text>
+  <text x="476" y="164" class="txt">Reading-Order Grouping</text>
+  <text x="476" y="182" class="txt">Optional Telugu Pass</text>
+
+  <rect x="690" y="96" width="190" height="96" class="box-accent"/>
+  <text x="706" y="124" class="hdr">4. Classify &amp; Extract</text>
+  <text x="706" y="146" class="txt">TF-IDF + Layout Classifier</text>
+  <text x="706" y="164" class="txt">Spatial KV + ML Ranker</text>
+  <text x="706" y="182" class="txt">JSON + Pixel BBoxes</text>
+
+  <rect x="915" y="96" width="170" height="96" class="box"/>
+  <text x="931" y="124" class="hdr">5. Rules Engine</text>
+  <text x="931" y="146" class="txt">Date &amp; Mandatory Fields</text>
+  <text x="931" y="164" class="txt">PAN / Aadhaar Verhoeff</text>
+  <text x="931" y="182" class="txt">Cross-Field &amp; Conf Gate</text>
+
+  <line x1="201" y1="144" x2="233" y2="144" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="425" y1="144" x2="458" y2="144" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="655" y1="144" x2="688" y2="144" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="880" y1="144" x2="913" y2="144" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: Routing & Compliance -->
+  <rect x="36" y="255" width="250" height="104" class="box"/>
+  <text x="54" y="283" class="hdr">PII Masking &amp; Safe Logs</text>
+  <text x="54" y="305" class="txt">Masks Aadhaar, PAN, Passport, Phone</text>
+  <text x="54" y="324" class="txt">UI Tables + Annotated Labels Masked</text>
+  <text x="54" y="343" class="txt">PIIMaskingLogFilter on App Logs</text>
+
+  <rect x="345" y="255" width="320" height="104" class="box-warn"/>
+  <text x="363" y="283" class="hdr">Human Review Queue (NEEDS_REVIEW)</text>
+  <text x="363" y="305" class="txt">Triggered when conf &lt; 0.80 or rule fails</text>
+  <text x="363" y="324" class="txt">Highlights Flagged BBox + Zoomed Crop</text>
+  <text x="363" y="343" class="txt">Reviewer Edits -&gt; Re-Validates -&gt; Approves</text>
+
+  <rect x="725" y="255" width="360" height="104" class="box-ok"/>
+  <text x="743" y="283" class="hdr">Straight-Through Output (AUTO_APPROVED)</text>
+  <text x="743" y="305" class="txt">Structured Masked JSON + Audit DB (SQLite)</text>
+  <text x="743" y="324" class="txt">Immutable Correction Trail (audit_trail.jsonl)</text>
+  <text x="743" y="343" class="txt">CPU Latency &lt; 3s/page | STP &amp; PPM Metrics</text>
+
+  <line x1="1000" y1="192" x2="1000" y2="253" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="950" y1="192" x2="540" y2="253" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="665" y1="307" x2="723" y2="307" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="345" y1="307" x2="288" y2="307" stroke="#1e3a5f" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <rect x="36" y="405" width="1049" height="80" class="box"/>
+  <text x="54" y="433" class="hdr">Trained Lightweight CPU Model Weights (&lt; 10 MB total, 0 GPU dependency)</text>
+  <text x="54" y="455" class="txt">• models/doc_classifier.joblib: TF-IDF (1-2 gram) + 7 geometric layout features -&gt; Calibrated LogisticRegression</text>
+  <text x="54" y="473" class="txt">• models/field_ranker.joblib: Char n-gram TF-IDF + 19 positional/regex/context features -&gt; LogisticRegression</text>
+</svg>
