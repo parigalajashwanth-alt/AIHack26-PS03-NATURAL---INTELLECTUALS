@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "train_form_00",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_00_clean.png",
+    "ground_truth": {
+      "name": "Divya Sharma",
+      "date": "02/01/1977",
+      "id_number": "HEZPS1819P",
+      "address": "702 Silver Oak Apt, Madhapur, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_01",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_01_clean.png",
+    "ground_truth": {
+      "name": "Vikram Patel",
+      "date": "09/03/1981",
+      "id_number": "5863 7940 2656",
+      "address": "14 MG Road, Indiranagar, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_02",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_02_clean.png",
+    "ground_truth": {
+      "name": "Siddharth Reddy",
+      "date": "04/07/1977",
+      "id_number": "DMMPR9407T",
+      "address": "42 Banjara Hills Road No 3, Pune, Maharashtra - 411004"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_03",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_03_clean.png",
+    "ground_truth": {
+      "name": "Lakshmi Deshmukh",
+      "date": "21/06/1980",
+      "id_number": "5103 4131 6475",
+      "address": "25 FC Road, Shivajinagar, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_04",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_04_clean.png",
+    "ground_truth": {
+      "name": "Neha Rao",
+      "date": "08/03/1989",
+      "id_number": "JYXPR1928Z",
+      "address": "19 Anna Salai, Teynampet, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_05",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_05_clean.png",
+    "ground_truth": {
+      "name": "Arjun Verma",
+      "date": "07/11/1990",
+      "id_number": "7030 5641 3955",
+      "address": "19 Anna Salai, Teynampet, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_06",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_06_clean.png",
+    "ground_truth": {
+      "name": "Arjun Deshmukh",
+      "date": "19/07/1986",
+      "id_number": "JEHPD8849P",
+      "address": "56 Park Street, Ballygunge, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_07",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_07_clean.png",
+    "ground_truth": {
+      "name": "Meera Nair",
+      "date": "17/05/1992",
+      "id_number": "2122 6916 6971",
+      "address": "56 Park Street, Ballygunge, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_08",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_08_clean.png",
+    "ground_truth": {
+      "name": "Aarav Deshmukh",
+      "date": "15/01/1998",
+      "id_number": "TJWPD5146F",
+      "address": "42 Banjara Hills Road No 3, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_form_09",
+    "split": "train",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_form_09_clean.png",
+    "ground_truth": {
+      "name": "Pranav Gupta",
+      "date": "20/06/1990",
+      "id_number": "3489 3252 8801",
+      "address": "88 Jubilee Hills Phase 2, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_00",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_00_clean.png",
+    "ground_truth": {
+      "name": "Aarav Reddy",
+      "date": "02/04/2025",
+      "id_number": "REC-351083",
+      "address": "25 FC Road, Shivajinagar, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_01",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_01_clean.png",
+    "ground_truth": {
+      "name": "Kavya Reddy",
+      "date": "16/09/2025",
+      "id_number": "REC-791798",
+      "address": "88 Jubilee Hills Phase 2, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_02",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_02_clean.png",
+    "ground_truth": {
+      "name": "Pooja Patel",
+      "date": "13/11/2026",
+      "id_number": "REC-426858",
+      "address": "19 Anna Salai, Teynampet, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_03",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_03_clean.png",
+    "ground_truth": {
+      "name": "Harsha Reddy",
+      "date": "11/01/2025",
+      "id_number": "REC-167136",
+      "address": "19 Anna Salai, Teynampet, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_04",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_04_clean.png",
+    "ground_truth": {
+      "name": "Aarav Reddy",
+      "date": "02/06/2025",
+      "id_number": "REC-170674",
+      "address": "14 MG Road, Indiranagar, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_05",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_05_clean.png",
+    "ground_truth": {
+      "name": "Pranav Deshmukh",
+      "date": "05/12/2026",
+      "id_number": "REC-665427",
+      "address": "56 Park Street, Ballygunge, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_06",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_06_clean.png",
+    "ground_truth": {
+      "name": "Kavya Kulkarni",
+      "date": "22/07/2026",
+      "id_number": "REC-201639",
+      "address": "19 Anna Salai, Teynampet, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_07",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_07_clean.png",
+    "ground_truth": {
+      "name": "Pooja Iyer",
+      "date": "21/02/2025",
+      "id_number": "REC-785197",
+      "address": "14 MG Road, Indiranagar, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_08",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_08_clean.png",
+    "ground_truth": {
+      "name": "Siddharth Reddy",
+      "date": "18/08/2025",
+      "id_number": "REC-299448",
+      "address": "19 Anna Salai, Teynampet, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_receipt_09",
+    "split": "train",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_receipt_09_clean.png",
+    "ground_truth": {
+      "name": "Sneha Verma",
+      "date": "15/09/2025",
+      "id_number": "REC-179046",
+      "address": "56 Park Street, Ballygunge, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_00",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_00_clean.png",
+    "ground_truth": {
+      "name": "Aarav Reddy",
+      "date": "01/07/1983",
+      "id_number": "PRRPR3602N",
+      "address": "19 Anna Salai, Teynampet, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_01",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_01_clean.png",
+    "ground_truth": {
+      "name": "Harsha Verma",
+      "date": "02/10/1990",
+      "id_number": "9234 3098 0502",
+      "address": "118 Sector 14, Gurugram, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_02",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_02_clean.png",
+    "ground_truth": {
+      "name": "Sneha Sharma",
+      "date": "19/10/1976",
+      "id_number": "CVCPS3619H",
+      "address": "42 Banjara Hills Road No 3, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_03",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_03_clean.png",
+    "ground_truth": {
+      "name": "Karthik Kulkarni",
+      "date": "15/10/1993",
+      "id_number": "5534 6247 5104",
+      "address": "25 FC Road, Shivajinagar, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_04",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_04_clean.png",
+    "ground_truth": {
+      "name": "Divya Reddy",
+      "date": "15/09/1997",
+      "id_number": "JEMPR1354F",
+      "address": "19 Anna Salai, Teynampet, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_05",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_05_clean.png",
+    "ground_truth": {
+      "name": "Lakshmi Menon",
+      "date": "07/12/1985",
+      "id_number": "6124 1182 4497",
+      "address": "14 MG Road, Indiranagar, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_06",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_06_clean.png",
+    "ground_truth": {
+      "name": "Vikram Deshmukh",
+      "date": "11/03/1995",
+      "id_number": "RJBPD1640A",
+      "address": "702 Silver Oak Apt, Madhapur, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_07",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_07_clean.png",
+    "ground_truth": {
+      "name": "Pranav Nair",
+      "date": "05/07/1979",
+      "id_number": "8801 1280 5985",
+      "address": "56 Park Street, Ballygunge, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_08",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_08_clean.png",
+    "ground_truth": {
+      "name": "Ananya Verma",
+      "date": "20/12/1979",
+      "id_number": "MGXPV3158P",
+      "address": "25 FC Road, Shivajinagar, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_id_card_09",
+    "split": "train",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_id_card_09_clean.png",
+    "ground_truth": {
+      "name": "Meera Nair",
+      "date": "08/04/2001",
+      "id_number": "2256 3421 6074",
+      "address": "88 Jubilee Hills Phase 2, Pune, Maharashtra - 411004"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_00",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_00_clean.png",
+    "ground_truth": {
+      "name": "Harsha Rao",
+      "date": "01/11/2025",
+      "id_number": "REF-2026-4652",
+      "address": "702 Silver Oak Apt, Madhapur, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_01",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_01_clean.png",
+    "ground_truth": {
+      "name": "Arjun Rao",
+      "date": "12/11/2026",
+      "id_number": "REF-2026-5573",
+      "address": "702 Silver Oak Apt, Madhapur, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_02",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_02_clean.png",
+    "ground_truth": {
+      "name": "Siddharth Sharma",
+      "date": "19/05/2025",
+      "id_number": "REF-2026-3925",
+      "address": "42 Banjara Hills Road No 3, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_03",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_03_clean.png",
+    "ground_truth": {
+      "name": "Divya Menon",
+      "date": "14/10/2025",
+      "id_number": "REF-2026-6139",
+      "address": "118 Sector 14, Gurugram, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_04",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_04_clean.png",
+    "ground_truth": {
+      "name": "Arjun Menon",
+      "date": "23/07/2025",
+      "id_number": "REF-2026-1727",
+      "address": "19 Anna Salai, Teynampet, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_05",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_05_clean.png",
+    "ground_truth": {
+      "name": "Vikram Rao",
+      "date": "20/06/2025",
+      "id_number": "REF-2026-6409",
+      "address": "118 Sector 14, Gurugram, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_06",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_06_clean.png",
+    "ground_truth": {
+      "name": "Lakshmi Gupta",
+      "date": "11/07/2026",
+      "id_number": "REF-2026-7691",
+      "address": "702 Silver Oak Apt, Madhapur, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_07",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_07_clean.png",
+    "ground_truth": {
+      "name": "Rohan Patel",
+      "date": "22/12/2025",
+      "id_number": "REF-2026-7211",
+      "address": "118 Sector 14, Gurugram, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_08",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_08_clean.png",
+    "ground_truth": {
+      "name": "Lakshmi Kulkarni",
+      "date": "07/07/2026",
+      "id_number": "REF-2026-5700",
+      "address": "14 MG Road, Indiranagar, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "train_letter_09",
+    "split": "train",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/train/train_letter_09_clean.png",
+    "ground_truth": {
+      "name": "Harsha Iyer",
+      "date": "17/08/2025",
+      "id_number": "REF-2026-4501",
+      "address": "56 Park Street, Ballygunge, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_00",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_form_00_clean.png",
+    "ground_truth": {
+      "name": "Karthik Verma",
+      "date": "08/08/1994",
+      "id_number": "HXKPV3320B",
+      "address": "25 FC Road, Shivajinagar, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_01",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_form_01_clean.png",
+    "ground_truth": {
+      "name": "Karthik Iyer",
+      "date": "26/12/1991",
+      "id_number": "5676 3201 6326",
+      "address": "118 Sector 14, Gurugram, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_02",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_form_02_clean.png",
+    "ground_truth": {
+      "name": "Harsha Sharma",
+      "date": "20/12/2003",
+      "id_number": "QEQPS8895Q",
+      "address": "19 Anna Salai, Teynampet, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_03",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_form_03_clean.png",
+    "ground_truth": {
+      "name": "Pooja Gupta",
+      "date": "23/05/1982",
+      "id_number": "9743 4873 4711",
+      "address": "56 Park Street, Ballygunge, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_04",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "skewed",
+    "image_path": "data/synthetic/test/test_form_04_skewed.png",
+    "ground_truth": {
+      "name": "Pranav Rao",
+      "date": "14/07/1985",
+      "id_number": "CEEPR3623C",
+      "address": "25 FC Road, Shivajinagar, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_05",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "blurred",
+    "image_path": "data/synthetic/test/test_form_05_blurred.png",
+    "ground_truth": {
+      "name": "Pooja Sharma",
+      "date": "18/12/1998",
+      "id_number": "8909 6705 4663",
+      "address": "19 Anna Salai, Teynampet, Pune, Maharashtra - 411004"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_06",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "skewed_and_blurred",
+    "image_path": "data/synthetic/test/test_form_06_skewed_and_blurred.png",
+    "ground_truth": {
+      "name": "Meera Iyer",
+      "date": "05/10/1992",
+      "id_number": "PRAPI6562Q",
+      "address": "19 Anna Salai, Teynampet, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_form_07",
+    "split": "test",
+    "doc_type": "form",
+    "variant": "telugu_bilingual",
+    "image_path": "data/synthetic/test/test_form_07_telugu_bilingual.png",
+    "ground_truth": {
+      "name": "Aarav Kulkarni",
+      "date": "11/07/1983",
+      "id_number": "8272 0465 3754",
+      "address": "14 MG Road, Indiranagar, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": true
+  },
+  {
+    "id": "test_receipt_00",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_receipt_00_clean.png",
+    "ground_truth": {
+      "name": "Pooja Verma",
+      "date": "24/09/2025",
+      "id_number": "REC-120324",
+      "address": "42 Banjara Hills Road No 3, Pune, Maharashtra - 411004"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_01",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_receipt_01_clean.png",
+    "ground_truth": {
+      "name": "Meera Deshmukh",
+      "date": "25/01/2025",
+      "id_number": "REC-142213",
+      "address": "42 Banjara Hills Road No 3, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_02",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_receipt_02_clean.png",
+    "ground_truth": {
+      "name": "Aarav Menon",
+      "date": "16/11/2025",
+      "id_number": "REC-232352",
+      "address": "88 Jubilee Hills Phase 2, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_03",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_receipt_03_clean.png",
+    "ground_truth": {
+      "name": "Harsha Choudhary",
+      "date": "20/10/2025",
+      "id_number": "REC-275939",
+      "address": "702 Silver Oak Apt, Madhapur, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_04",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "skewed",
+    "image_path": "data/synthetic/test/test_receipt_04_skewed.png",
+    "ground_truth": {
+      "name": "Lakshmi Reddy",
+      "date": "22/07/2026",
+      "id_number": "REC-703766",
+      "address": "14 MG Road, Indiranagar, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_05",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "blurred",
+    "image_path": "data/synthetic/test/test_receipt_05_blurred.png",
+    "ground_truth": {
+      "name": "Meera Reddy",
+      "date": "26/02/2025",
+      "id_number": "REC-729577",
+      "address": "702 Silver Oak Apt, Madhapur, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_06",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "skewed_and_blurred",
+    "image_path": "data/synthetic/test/test_receipt_06_skewed_and_blurred.png",
+    "ground_truth": {
+      "name": "Pooja Deshmukh",
+      "date": "21/06/2025",
+      "id_number": "REC-630538",
+      "address": "25 FC Road, Shivajinagar, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_receipt_07",
+    "split": "test",
+    "doc_type": "receipt",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_receipt_07_clean.png",
+    "ground_truth": {
+      "name": "Kavya Reddy",
+      "date": "27/08/2025",
+      "id_number": "REC-766459",
+      "address": "118 Sector 14, Gurugram, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_00",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_id_card_00_clean.png",
+    "ground_truth": {
+      "name": "Sneha Choudhary",
+      "date": "27/02/1983",
+      "id_number": "TRQPC6945H",
+      "address": "702 Silver Oak Apt, Madhapur, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_01",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_id_card_01_clean.png",
+    "ground_truth": {
+      "name": "Harsha Patel",
+      "date": "09/10/1997",
+      "id_number": "8507 5273 5452",
+      "address": "56 Park Street, Ballygunge, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_02",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_id_card_02_clean.png",
+    "ground_truth": {
+      "name": "Pranav Gupta",
+      "date": "16/11/1997",
+      "id_number": "GCHPG6783Y",
+      "address": "14 MG Road, Indiranagar, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_03",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_id_card_03_clean.png",
+    "ground_truth": {
+      "name": "Kavya Iyer",
+      "date": "14/12/1992",
+      "id_number": "6363 4957 8858",
+      "address": "14 MG Road, Indiranagar, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_04",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "skewed",
+    "image_path": "data/synthetic/test/test_id_card_04_skewed.png",
+    "ground_truth": {
+      "name": "Siddharth Rao",
+      "date": "18/12/1980",
+      "id_number": "KJHPR1351Z",
+      "address": "56 Park Street, Ballygunge, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_05",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "blurred",
+    "image_path": "data/synthetic/test/test_id_card_05_blurred.png",
+    "ground_truth": {
+      "name": "Vikram Choudhary",
+      "date": "09/01/1976",
+      "id_number": "6134 3524 0822",
+      "address": "56 Park Street, Ballygunge, Chennai, Tamil Nadu - 600018"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_06",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "skewed_and_blurred",
+    "image_path": "data/synthetic/test/test_id_card_06_skewed_and_blurred.png",
+    "ground_truth": {
+      "name": "Lakshmi Choudhary",
+      "date": "11/03/1976",
+      "id_number": "RDAPC9477Q",
+      "address": "88 Jubilee Hills Phase 2, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_id_card_07",
+    "split": "test",
+    "doc_type": "id_card",
+    "variant": "telugu_bilingual",
+    "image_path": "data/synthetic/test/test_id_card_07_telugu_bilingual.png",
+    "ground_truth": {
+      "name": "Pranav Iyer",
+      "date": "04/09/1999",
+      "id_number": "8719 0229 4137",
+      "address": "42 Banjara Hills Road No 3, Hyderabad, Telangana - 500034"
+    },
+    "has_telugu": true
+  },
+  {
+    "id": "test_letter_00",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_letter_00_clean.png",
+    "ground_truth": {
+      "name": "Pooja Menon",
+      "date": "15/08/2026",
+      "id_number": "REF-2026-7232",
+      "address": "19 Anna Salai, Teynampet, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_01",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_letter_01_clean.png",
+    "ground_truth": {
+      "name": "Pooja Verma",
+      "date": "25/04/2025",
+      "id_number": "REF-2026-2625",
+      "address": "14 MG Road, Indiranagar, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_02",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_letter_02_clean.png",
+    "ground_truth": {
+      "name": "Pranav Deshmukh",
+      "date": "06/09/2025",
+      "id_number": "REF-2026-4929",
+      "address": "42 Banjara Hills Road No 3, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_03",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_letter_03_clean.png",
+    "ground_truth": {
+      "name": "Sneha Sharma",
+      "date": "10/01/2025",
+      "id_number": "REF-2026-8699",
+      "address": "118 Sector 14, Gurugram, Pune, Maharashtra - 411004"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_04",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "skewed",
+    "image_path": "data/synthetic/test/test_letter_04_skewed.png",
+    "ground_truth": {
+      "name": "Lakshmi Choudhary",
+      "date": "03/11/2025",
+      "id_number": "REF-2026-8438",
+      "address": "702 Silver Oak Apt, Madhapur, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_05",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "blurred",
+    "image_path": "data/synthetic/test/test_letter_05_blurred.png",
+    "ground_truth": {
+      "name": "Vikram Kulkarni",
+      "date": "21/03/2026",
+      "id_number": "REF-2026-4683",
+      "address": "42 Banjara Hills Road No 3, Mumbai, Maharashtra - 400051"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_06",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "skewed_and_blurred",
+    "image_path": "data/synthetic/test/test_letter_06_skewed_and_blurred.png",
+    "ground_truth": {
+      "name": "Rohan Reddy",
+      "date": "20/12/2026",
+      "id_number": "REF-2026-6039",
+      "address": "14 MG Road, Indiranagar, Bengaluru, Karnataka - 560038"
+    },
+    "has_telugu": false
+  },
+  {
+    "id": "test_letter_07",
+    "split": "test",
+    "doc_type": "letter",
+    "variant": "clean",
+    "image_path": "data/synthetic/test/test_letter_07_clean.png",
+    "ground_truth": {
+      "name": "Harsha Reddy",
+      "date": "23/07/2026",
+      "id_number": "REF-2026-5982",
+      "address": "56 Park Street, Ballygunge, Kolkata, West Bengal - 700019"
+    },
+    "has_telugu": false
+  }
+]

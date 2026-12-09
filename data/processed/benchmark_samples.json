@@ -1,0 +1,300 @@
+{
+  "funsd": [
+    {
+      "id": "funsd_82092117",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82092117.png",
+      "qa_pairs": {
+        "to:": "George Baroody",
+        "date:": "12 /10 /98",
+        "fax:": "614 -466 -5087",
+        "note:": "THIS MESSAGE IS INTENDED ONLY FOR THE USE OF THE INDIVIDUAL OR ENTITY TO WHOM IT IS ADDRESSED AND MAY CONTAIN INFORMATION THAT IS PRIVILEGED. CONFIDENTIAL, AND EXEMPT FROM DISCLOSURE UNDER APPLICABLE LAW. If the reader of this message is not the intended recipient of the employee or agent responsible for delivering the message to the intended recipient, you are hereby notified that any dissemination, distribution, copying, or conveying of this communication in any manner is strictly prohibited. If you have received this comunication in error, please notify us immediately by telephone and return the original message to us at the address below via the U. S. Postal Service. Thank you for your cooperation.",
+        "fax no.": "(614) 466- 5087",
+        "fax number:": "(336) 335- 7392",
+        "phone number:": "(336) 335- 7363",
+        "number of pages including cover sheet:": "3",
+        "sender /phone number:": "June Flynn for Eric Brown/ (614) 466- 8980"
+      }
+    },
+    {
+      "id": "funsd_82200067_0069",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82200067_0069.png",
+      "qa_pairs": {
+        "to:": "K. A. Sparrow",
+        "from:": "T. D. Blachly",
+        "division:": "Helena # REPS: 4",
+        "region:": "(ONLY IF PARTIAL REGION CONTINUE WITH DIVISION (S) SCOPE)",
+        "sep 15": "x",
+        "name of account": "Astro Gas",
+        "volume": "600 / 7",
+        "no. of stores": "20"
+      }
+    },
+    {
+      "id": "funsd_82250337_0338",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82250337_0338.png",
+      "qa_pairs": {
+        "to:": "Sam Zolot",
+        "from:": "D. J. Landro",
+        "date:": "2- Dec- 97",
+        "manufacturer:": "B&W",
+        "brand:": "Kool Waterfall",
+        "nov.": "X",
+        "type of packings:": "All Packings",
+        "test market geography:": "Divisions 621 and 627 wisconsin",
+        "price point:": "FULLS $ P/ V $",
+        "sales force involvement:": "They have crew- worked distribution, and it is reported that they may crew- work it again Sales force has been busy promoting old style backs to clean up inventory. All POS is being converted to \"B\" Kool.",
+        "distributors acceptance intro terms intro deals involvement:": "All accounts have the new packaging. It was not a problem obtaining new distribution. All accounts appear to have 100% distribution of new packings.",
+        "chains acceptance/ merchandising:": "This has not been a problem. New packaging is just following on the old \"packaging\".",
+        "independents acceptance/ merchandising:": "Very well received. The packs are peing consolidated and promoted in select retail locations at 40 off $4 00 off cartons.",
+        "advertising effectiveness of p. o. s.:": "The theme \"B\" Kool has replaced all previous POS. They have effectively replaced all old POS. New door signage, hour signs, poster mats, and clocks have the new design. \"B\" Kool also appears on billboards in llinois."
+      }
+    },
+    {
+      "id": "funsd_82251504",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82251504.png",
+      "qa_pairs": {
+        "cc:": "D. O. S.",
+        ":": "R. W. Caldarella",
+        "from:": "Kent B. Mills",
+        "area:": "5",
+        "region:": "17",
+        "chains:": "This program has been successful to date with chains where our \"Flex",
+        "independents:": "Additional P. V. merchandising is being secured quickly,",
+        "distribution by/ to:": "DM to RSM 1st of Month RSM to R W. C. 10th",
+        "comment on the assembly of displays and": "The displays are easily assembled and durable. Some questions have been raised conceming the inability to be flush with the counter and/ or against the register. As well as the ability to place this or the Back Bar if the settlement goes through",
+        "application of shields:": "The displays are easily assembled and durable. Some questions have been raised conceming the inability to be flush with the counter and/ or against the register. As well as the ability to place this or the Back Bar if the settlement goes through",
+        "pemanent advertising evaluation/ effectiveness/ acceptance: (p- 1/ p- 5 & c 5 plans only:": "Not available at this time"
+      }
+    },
+    {
+      "id": "funsd_82252956_2958",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82252956_2958.png",
+      "qa_pairs": {
+        "to:": "K. A. Sparrow",
+        "from:": "D. J. Landro",
+        "subject:": "OLD GOLD MENTHOL LIGHTS & ULTRA LIGHTS 100'S PROGRESS REPORT",
+        "division name:": "Milw. North",
+        "# rep": "7",
+        "name of account": "Walgreen Drug",
+        "ind/lor volume": "144/14",
+        "no. of stores": "93"
+      }
+    },
+    {
+      "id": "funsd_82253058_3059",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82253058_3059.png",
+      "qa_pairs": {
+        "to:": "MRS. K. A. SPARROW",
+        "from:": "R. G. Ryan",
+        "date:": "12/ 10/ 96",
+        "nov": "X",
+        "manufacturer": "R. J. Reynolds",
+        "brand:": "Camel Menthol",
+        "type of packings:": "Full Flavor Box and Light Box",
+        "test market geography": "All of Region 7.",
+        "price point:": "FULL $ 11.89 P/ V $ (Indicate Distributor's Cost Per Carton)",
+        "sales force involvement:": "carton fixtures in the Camel section. Also placing metal signs and temporary counter displays.",
+        "distributors - acceptance/ intro terms/ intro deals:": "Product is being introduced to all Direct: Accounts in the Region. Acceptance is spotty at this time.",
+        "distributor involvement:": "Assembly of promotional products and shipment to retail Indianapolis Direct Accounts are reported to be receiving B1G1F product.",
+        "chains - acceptance/ merchandising allowance": "Chain acceptance has been very good.",
+        "independents - acceptance/ merchandising allowance": "Acceptance is better at high volume locations than at lower volume retail calls."
+      }
+    },
+    {
+      "id": "funsd_82253245_3247",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82253245_3247.png",
+      "qa_pairs": {
+        "to:": "K. A. Sparrow",
+        "from:": "R. E. Lane",
+        "sell": "Style Full Price accepted the introduction of the low price",
+        "june 30": "X",
+        "bigif 2 for 1:": "the system. This aided the field greatly during the transition",
+        "$ 7.00 carton coupon/ buydown:": "Those situations were limited.",
+        "name of account": "Widman Drugs",
+        "ind/ lor volume": "137/ 20",
+        "no. of stores": "183",
+        "no of stores": "43"
+      }
+    },
+    {
+      "id": "funsd_82253362_3364",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82253362_3364.png",
+      "qa_pairs": {
+        "to:": "K. A. Sparrow",
+        "from:": "J. L. McGinnis",
+        "subject:": "MAVERICK SPECIALS MENTHOL - PROGRESS REPORT",
+        "full": "X",
+        "sep 22": "\u2611",
+        "name of account": "Walgreen's",
+        "ind/ lor volume": "?",
+        "no. of stores": "177"
+      }
+    },
+    {
+      "id": "funsd_82254765",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82254765.png",
+      "qa_pairs": {
+        "to:": "K. A. SPARROW",
+        "from:": "S. Reindel",
+        "items": "WATER BOTTLES",
+        "date to nyo:": "1/24/97",
+        "div. name/ no:": "Nassau/ 107",
+        "name of event:": "H. Levinson Tradeshow",
+        "\"date of event:": "3/18/97",
+        "samples/ items required:": "SAMPLE 10'S (400 PACKS PER CASE)",
+        "newport k. s.": "2",
+        "newport lts k. s.": "1",
+        "true k. s.": "1",
+        "kent k. s.": "1",
+        "quantity required": "500",
+        "customer shipping number": "198- 1160006",
+        "date forwarded to promotion services:": "zbulan"
+      }
+    },
+    {
+      "id": "funsd_82491256",
+      "dataset": "FUNSD",
+      "doc_type": "form",
+      "image_path": "data/raw/funsd/dataset/testing_data/images/82491256.png",
+      "qa_pairs": {
+        "court:": "San Francisco Superior Court - No. 996378",
+        "case name:": "Wanda G. Robinson and Carroll Robinson v Raybestos- Manhattan, et al.",
+        "lorillard entities:": "Lorillard Tobacco Company",
+        "date filed:": "July 23, 1998",
+        "date served:": "August 3, 1998",
+        "case type:": "Asbestos",
+        "plaintiff counsel:": "Wartnick, Chaber, Harowitz, Smith & Tigerman Madelyn J. Chaber 101 California Street, Suite 2200 San Francisco, California 94111 415 986- 5566"
+      }
+    }
+  ],
+  "sroie": [
+    {
+      "id": "sroie_test_00",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_00.jpg",
+      "ground_truth": {
+        "name": "OJC MARKETING SDN BHD",
+        "date": "15/01/2019",
+        "address": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, B1750 MASAI, JOHOR"
+      }
+    },
+    {
+      "id": "sroie_test_01",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_01.jpg",
+      "ground_truth": {
+        "name": "OJC MARKETING SDN BHD",
+        "date": "02/01/2019",
+        "address": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR"
+      }
+    },
+    {
+      "id": "sroie_test_02",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_02.jpg",
+      "ground_truth": {
+        "name": "PERNIAGAAN ZHENG HUI",
+        "date": "09/02/2018",
+        "address": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU"
+      }
+    },
+    {
+      "id": "sroie_test_03",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_03.jpg",
+      "ground_truth": {
+        "name": "PETRON BKT LANJAN SB",
+        "date": "01/02/2018",
+        "address": "KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN,SG BULOH 47000 SUNGAI BUL"
+      }
+    },
+    {
+      "id": "sroie_test_04",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_04.jpg",
+      "ground_truth": {
+        "name": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "date": "18/01/2018",
+        "address": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR"
+      }
+    },
+    {
+      "id": "sroie_test_05",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_05.jpg",
+      "ground_truth": {
+        "name": "SIN LIANHAP SDN BHD",
+        "date": "05/02/2018",
+        "address": "LOT 13, JALAN IPOH, KG BATU 30, ULU YAM LAMA 44300 BTG KALI, SELANGOR."
+      }
+    },
+    {
+      "id": "sroie_test_06",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_06.jpg",
+      "ground_truth": {
+        "name": "CROSS CHANNEL NETWORK SDN. BHD.",
+        "date": "29/01/2018",
+        "address": "47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR."
+      }
+    },
+    {
+      "id": "sroie_test_07",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_07.jpg",
+      "ground_truth": {
+        "name": "CROSS CHANNEL NETWORK SDN. BHD.",
+        "date": "31/12/2017",
+        "address": "47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR."
+      }
+    },
+    {
+      "id": "sroie_test_08",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_08.jpg",
+      "ground_truth": {
+        "name": "SWC ENTERPRISE SDN BHD",
+        "date": "08/01/2018",
+        "address": "NO. 5-7, JALAN MAHAGONI 7/1, SEKYSEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR."
+      }
+    },
+    {
+      "id": "sroie_test_09",
+      "dataset": "SROIE",
+      "doc_type": "receipt",
+      "image_path": "data/raw/sroie/sroie_test_09.jpg",
+      "ground_truth": {
+        "name": "LIGHTROOM GALLERY SDN BHD",
+        "date": "20/11/2017",
+        "address": "NO: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA"
+      }
+    }
+  ]
+}
