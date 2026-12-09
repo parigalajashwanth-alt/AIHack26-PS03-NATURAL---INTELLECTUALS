@@ -85,14 +85,25 @@ See [docs/architecture.md](docs/architecture.md) for full data-flow details and 
 
 ### 1. Create virtual environment & install dependencies
 
+**macOS / Linux:**
 ```bash
-python3.13 -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
 ```
 
-*(Optional for Telugu stretch OCR via Tesseract on macOS: `brew install tesseract`, plus either `brew install tesseract-lang` or download `tel.traineddata` from `tesseract-ocr/tessdata_fast` into `/opt/homebrew/share/tessdata/tel.traineddata`)*
+**Windows (PowerShell):**
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+
+**Optional Telugu OCR setup (Stretch goal):**
+- **macOS:** `brew install tesseract`, plus either `brew install tesseract-lang` or download `tel.traineddata` from `tesseract-ocr/tessdata_fast` into `/opt/homebrew/share/tessdata/tel.traineddata`.
+- **Windows:** Install Tesseract OCR (add `C:\Program Files\Tesseract-OCR` to `PATH`) and select **Telugu (`tel`)** during setup, or place `tel.traineddata` from `tesseract-ocr/tessdata_fast` into `C:\Program Files\Tesseract-OCR\tessdata\tel.traineddata`.
 
 ### 2. Generate synthetic KYC data, download benchmark samples, train & evaluate
 
